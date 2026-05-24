@@ -1,0 +1,11241 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+  <meta charset="utf-8">
+
+
+
+
+
+
+
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+
+
+
+
+
+
+  <title>Index - Invent Bootstrap Template</title>
+
+
+
+
+
+
+
+  <meta name="description" content="">
+
+
+
+
+
+
+
+  <meta name="keywords" content="">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Favicons -->
+
+
+
+
+
+
+
+  <link href="assets/img/favicon.png" rel="icon">
+
+
+
+
+
+
+
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Fonts -->
+
+
+
+
+
+
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+
+
+
+
+
+
+
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+
+
+
+
+
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Vendor CSS Files -->
+
+
+
+
+
+
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+
+
+
+
+
+
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+
+
+
+
+
+
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Main CSS File -->
+
+
+
+
+
+
+
+  <link href="assets/css/main.css" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- =======================================================
+
+
+
+
+
+
+
+  * Template Name: Invent
+
+
+
+
+
+
+
+  * Template URL: https://bootstrapmade.com/invent-bootstrap-business-template/
+
+
+
+
+
+
+
+  * Updated: May 12 2025 with Bootstrap v5.3.6
+
+
+
+
+
+
+
+  * Author: BootstrapMade.com
+
+
+
+
+
+
+
+  * License: https://bootstrapmade.com/license/
+
+
+
+
+
+
+
+  ======================================================== -->
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body class="index-page">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+
+
+
+
+
+
+
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+
+
+
+
+
+
+      <div class="nav-pill d-flex align-items-center justify-content-between w-100">
+
+
+
+        <a href="{{ url('/') }}" class="logo d-flex align-items-center me-auto me-xl-0">
+
+
+
+          <h1 class="sitename">Invent</h1><span>.</span>
+
+
+
+        </a>
+
+
+
+
+
+
+
+        <nav id="navmenu" class="navmenu">
+
+
+
+          <ul>
+
+
+
+            <li><a href="#hero" class="active">Home</a></li>
+
+
+
+            <li><a href="#about">About</a></li>
+
+
+
+            <li><a href="#how-we-work">How We Work</a></li>
+
+
+
+            <li><a href="#services">Services</a></li>
+
+
+
+            <li><a href="#contact">Contact</a></li>
+
+
+
+          </ul>
+
+
+
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+
+
+
+        </nav>
+
+
+
+
+
+
+
+        <div class="header-actions d-flex align-items-center">
+
+
+
+          <a href="#" class="nav-icon-btn js-nav-search-toggle" aria-label="Search"><i class="bi bi-search"></i></a>
+
+
+
+          <div class="nav-search">
+
+
+
+            <form class="nav-search-form" autocomplete="off">
+
+
+
+              <input type="text" class="nav-search-input" placeholder="Cari..." aria-label="Search input">
+
+
+
+              <a href="#" class="nav-search-close js-nav-search-close" aria-label="Close search"><i class="bi bi-x"></i></a>
+
+
+
+            </form>
+
+
+
+          </div>
+
+
+
+          <a href="#" class="btn-login" aria-label="Login">Login</a>
+
+
+
+        </div>
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+  </header>
+
+
+
+
+
+
+
+  <main class="main">
+
+
+
+
+
+
+
+   <!-- Hero Section -->
+
+
+
+
+
+
+
+    <section id="hero" class="hero section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row align-items-center">
+
+
+
+
+
+
+
+          <div class="col-lg-6">
+
+
+
+
+
+
+
+            <div class="hero-content" data-aos="fade-right" data-aos-delay="200">
+
+
+
+
+
+
+
+              <span class="subtitle">Excellence in Construction</span>
+
+
+
+
+
+
+
+              <h1>Building Tomorrow's Landmarks Today</h1>
+
+
+
+
+
+
+
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam et purus a odio finibus bibendum in sit amet leo. Mauris feugiat at orci maximus feugiat.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="hero-buttons">
+
+
+
+
+
+
+
+                <a href="#" class="btn-primary">Request a Quote</a>
+
+
+
+
+
+
+
+                <a href="#" class="btn-secondary">Our Projects</a>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="trust-badges">
+
+
+
+
+
+
+
+                <div class="badge-item">
+
+
+
+
+
+
+
+                  <i class="bi bi-building-check"></i>
+
+
+
+
+
+
+
+                  <div class="badge-text">
+
+
+
+
+
+
+
+                    <span class="count">25+</span>
+
+
+
+
+
+
+
+                    <span class="label">Years Experience</span>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="badge-item">
+
+
+
+
+
+
+
+                  <i class="bi bi-trophy"></i>
+
+
+
+
+
+
+
+                  <div class="badge-text">
+
+
+
+
+
+
+
+                    <span class="count">500+</span>
+
+
+
+
+
+
+
+                    <span class="label">Projects Completed</span>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="badge-item">
+
+
+
+
+
+
+
+                  <i class="bi bi-people"></i>
+
+
+
+
+
+
+
+                  <div class="badge-text">
+
+
+
+
+
+
+
+                    <span class="count">300+</span>
+
+
+
+
+
+
+
+                    <span class="label">Satisfied Clients</span>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="hero-image">
+
+
+
+
+
+
+
+              <img src="assets/img/showcase-3.webp" alt="Construction Project" class="img-fluid">
+
+
+
+
+
+
+
+              <div class="image-badge">
+
+
+
+
+
+
+
+                <span>ISO 9001:2015</span>
+
+
+
+
+
+
+
+                <p>Certified Construction</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Hero Section -->
+
+
+
+
+
+
+
+    <!-- About Section -->
+
+
+
+
+
+
+
+    <section id="about" class="about section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row gy-4">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+            <p class="who-we-are">Visi Kota Bogor 2025-2030</p>
+
+
+
+
+
+
+
+            <h3>BOGOR BERES - BOGOR MAJU</h3>
+
+
+
+
+
+
+
+            <p class="about-lead">
+
+
+
+
+
+
+
+              Visi dan misi ini menjadi arah pembangunan Kota Bogor untuk memperkuat layanan publik dan meningkatkan kesejahteraan masyarakat.
+
+
+
+
+
+
+
+            </p>
+
+
+
+
+
+
+
+            <p class="about-desc">
+
+
+
+
+
+
+
+              Bogor Innovation Award mendorong kolaborasi lintas sektor serta mengapresiasi inovasi yang selaras dengan prioritas pembangunan Kota Bogor.
+
+
+
+
+
+
+
+            </p>
+
+
+
+
+
+
+
+            <p class="misi-title">
+
+
+
+
+
+
+
+              Misi Kota Bogor 2025 - 2030
+
+
+
+
+
+
+
+            </p>
+
+
+
+
+
+
+
+            <ul>
+
+
+
+
+
+
+
+              <li><i class="bi bi-check-circle"></i> <span>Mewujudkan Kota Bogor yang Cerdas</span></li>
+
+
+
+
+
+
+
+              <li><i class="bi bi-check-circle"></i> <span>Mewujudkan Kota Bogor yang Sehat dan Sejahtera</span></li>
+
+
+
+
+
+
+
+              <li><i class="bi bi-check-circle"></i> <span>Mewujudkan Kota Bogor yang Lancar</span></li>
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-6 about-images" data-aos="fade-up" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="row gy-4">
+
+
+
+
+
+
+
+              <div class="col-lg-6">
+
+
+
+
+
+
+
+                <img src="assets/img/about/tugu-kujang.jpg" class="img-fluid" alt="">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="col-lg-6">
+
+
+
+
+
+
+
+                <div class="row gy-4">
+
+
+
+
+
+
+
+                  <div class="col-lg-12">
+
+
+
+
+
+
+
+                    <img src="assets/img/about/bogor-city-hall-front-and-square.jpg" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="col-lg-12">
+
+
+
+
+
+
+
+                    <img src="assets/img/about/bogor-city-hall-front.jpg" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </section><!-- /About Section -->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- How We Work Section -->
+
+
+
+
+
+
+
+    <section id="how-we-work" class="how-we-work section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>How We Work</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="steps-5">
+
+
+
+
+
+
+
+          <div class="process-container">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="process-item position-relative" data-aos="fade-up" data-aos-delay="200">
+
+
+
+
+
+
+
+              <div class="content">
+
+
+
+
+
+
+
+                <span class="step-number">01</span>
+
+
+
+
+
+
+
+                <div class="card-body">
+
+
+
+
+
+
+
+                  <div class="step-icon">
+
+
+
+
+
+
+
+                    <i class="bi bi-clipboard-data"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="step-content">
+
+
+
+
+
+
+
+                    <h3>Tentang BIA</h3>
+
+
+
+
+
+
+
+                    <p>Penjelasan umum mengenai Bogor Innovation Award</p>
+
+
+
+                    <p class="text-muted small">Selengkapnya →</p>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <a href="{{ route('how-we-work.details', 'tentang-bia') }}" class="stretched-link" aria-label="Tentang BIA"></a>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Process Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="process-item position-relative" data-aos="fade-up" data-aos-delay="300">
+
+
+
+
+
+
+
+              <div class="content">
+
+
+
+
+
+
+
+                <span class="step-number">02</span>
+
+
+
+
+
+
+
+                <div class="card-body">
+
+
+
+
+
+
+
+                  <div class="step-icon">
+
+
+
+
+
+
+
+                    <i class="bi bi-bullseye"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="step-content">
+
+
+
+
+
+
+
+                    <h3>Maksud & Tujuan</h3>
+
+
+
+
+
+
+
+                    <p>Gambaran tujuan penyelenggaraan BIA serta dampak yang ingin dicapai.</p>
+
+
+
+                    <p class="text-muted small">Selengkapnya →</p>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <a href="{{ route('how-we-work.details', 'maksud-tujuan') }}" class="stretched-link" aria-label="Maksud & Tujuan"></a>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Process Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="process-item position-relative" data-aos="fade-up" data-aos-delay="400">
+
+
+
+
+
+
+
+              <div class="content">
+
+
+
+
+
+
+
+                <span class="step-number">03</span>
+
+
+
+
+
+
+
+                <div class="card-body">
+
+
+
+
+
+
+
+                  <div class="step-icon">
+
+
+
+
+
+
+
+                    <i class="bi bi-award"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="step-content">
+
+
+
+
+
+
+
+                    <h3>Manfaat BIA</h3>
+
+
+
+
+
+
+
+                    <p>Manfaat yang diperoleh peserta, masyarakat, dan pemerintah daerah.</p>
+
+
+
+                    <p class="text-muted small">Selengkapnya →</p>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <a href="{{ route('how-we-work.details', 'manfaat-bia') }}" class="stretched-link" aria-label="Manfaat BIA"></a>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Process Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="process-item position-relative" data-aos="fade-up" data-aos-delay="500">
+
+
+
+
+
+
+
+              <div class="content">
+
+
+
+
+
+
+
+                <span class="step-number">04</span>
+
+
+
+
+
+
+
+                <div class="card-body">
+
+
+
+
+
+
+
+                  <div class="step-icon">
+
+
+
+
+
+
+
+                    <i class="bi bi-hammer"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="step-content">
+
+
+
+
+
+
+
+                    <h3>Dasar Hukum</h3>
+
+
+
+
+
+
+
+                    <p>Landasan peraturan dan kebijakan yang mendasari pelaksanaan BIA.</p>
+
+
+
+                    <p class="text-muted small">Selengkapnya →</p>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <a href="{{ route('how-we-work.details', 'dasar-hukum') }}" class="stretched-link" aria-label="Dasar Hukum"></a>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Process Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /How We Work Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Services Section -->
+
+
+
+
+
+
+
+    <section id="services" class="services section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Services</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row justify-content-center g-5">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="100">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/energi.png') }}" alt="Energi Terbarukan" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Energi Terbarukan</h3>
+
+
+
+
+
+
+
+                <p>Energi terbarukan merujuk pada sumber daya energi alam yang dapat diperbaharui secara terus-menerus dan tidak terbatas, seperti sinar matahari, angin, air, panas bumi, dan biomassa.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="100">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/tik.png') }}" alt="Teknologi Informasi &amp; Komunikasi" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Teknologi Informasi &amp; Komunikasi</h3>
+
+
+
+
+
+
+
+                <p>Kompetisi yang bertujuan untuk merangsang kreativitas dan mendorong pengembangan ide-ide baru di bidang teknologi informasi dan komunikasi.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/agri.png') }}" alt="Agribisnis" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Pangan & Agribisnis</h3>
+
+
+
+
+
+
+
+                <p>Pangan dalam agribisnis merupakan suatu keharusan agar produk yang dihasilkan selalu mendapat tempat di mata konsumen dan memberikan nilai tambah yang optimal bagi para pelaku yang terlibat di dalamnya.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/pndidik.png') }}" alt="Pendidikan" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Pendidikan</h3>
+
+
+
+
+
+
+
+                <p>Inovasi pendidikan adalah suatu gagasan, produk, atau pekerjaan baru yang dapat digunakan sebagai pembaharu untuk mencapai tujuan pendidikan atau memecahkan masalah dalam dunia pendidikan</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/air.png') }}" alt="Air Minum, Kebersihan, dan Lingkungan Hidup" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Air Minum, Kebersihan, dan Lingkungan&nbsp;Hidup</h3>
+
+
+
+
+
+
+
+                <p>bertujuan untuk mendorong ide-ide kreatif dan solusi inovatif dalam mengatasi permasalahan air bersih, sanitasi, dan lingkungan guna meningkatkan kualitas hidup masyarakat.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/trans.png') }}" alt="Transportasi Ramah Lingkungan" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Transportasi Ramah Lingkungan</h3>
+
+
+
+
+
+
+
+                <p>Transportasi ramah lingkungan atau yang biasa dikenal dengan Green Transportation merupakan inovasi berkelanjutan yang dipromosikan untuk mengurangi emisi karbon, mengurangi polusi dan menghemat energi</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="400">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/ekonomi.png') }}" alt="Ekonomi Kreatif" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Ekonomi Kreatif</h3>
+
+
+
+
+
+
+
+                <p>Ekonomi kreatif merupakan proses ekonomi yang termasuk kegiatan produksi dan distribusi barang serta jasa di dalamnya yang membutuhkan gagasan dan ide kreatif serta kemampuan intelektual dalam membangunnya.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="400">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/obat.png') }}" alt="Kesehatan &amp; Obat-obatan" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Kesehatan &amp; Obat-obatan</h3>
+
+
+
+
+
+
+
+                <p>Inovasi dalam kesehatan dan obat-obatan mencakup berbagai terobosan dan kemajuan yang dirancang untuk meningkatkan kualitas perawatan kesehatan, mengatasi penyakit, dan memperbaiki kualitas hidup pasien.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-right" data-aos-delay="400">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/kerajin.png') }}" alt="Kerajinan Rumah Tangga" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Kerajinan Rumah Tangga</h3>
+
+
+
+
+
+
+
+                <p>Penerapan ide baru dalam pembuatan barang kerajinan di rumah, dengan memanfaatkan teknik, bahan, atau desain inovatif untuk meningkatkan kualitas, fungsi, dan efisiensi produk.</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-delay="400">
+
+
+
+
+
+
+
+            <div class="service-item">
+
+
+
+
+
+
+
+              <div class="service-icon has-img">
+
+
+
+
+
+
+
+                <img src="{{ asset('assets/img/sosial.png') }}" alt="Sosial" class="service-icon-img">
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="service-content">
+
+
+
+
+
+
+
+                <h3>Sosial</h3>
+
+
+
+
+
+
+
+                <p>Inovasi sosial adalah kegiatan pemberdayaan yang dapat menyelesaikan permasalahan/kebutuhan sosial dan mendorong perbaikan kapabilitas dan hubungan sosial, serta pemanfaatan asset dan sumberdaya yang lebih baik</p>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div><!-- End Service Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Services Section -->
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Stats Section -->
+
+
+
+    <section id="stats" class="stats section light-background">
+
+
+
+      <div class="container" data-aos="fade-up">
+
+
+
+        <div class="row gy-4">
+
+
+
+          <div class="col-12">
+
+
+
+            <div class="stats-content text-center">
+
+
+
+              <h3>Data Kategori Peserta</h3>
+
+
+
+              <p class="stats-desc">
+
+
+
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod magna vel libero tincidunt, in finibus nisi faucibus. Proin vel erat nec orci sagittis ullamcorper vel at urna.
+
+
+
+              </p>
+
+
+
+            </div>
+
+
+
+          </div>
+
+
+
+          <div class="col-12">
+
+
+
+            <div class="stats-grid-government">
+
+
+
+              <div class="stat-item-government">
+
+
+
+                <div class="stat-info-government">
+
+
+
+                  <span class="stat-number-government">Pelajar SMP/MTS</span>
+
+
+
+                  <span class="stat-label-government">Total</span>
+
+
+
+                </div>
+
+
+
+              </div>
+
+
+
+              <div class="stat-item-government">
+
+
+
+                <div class="stat-info-government">
+
+
+
+                  <span class="stat-number-government">Pelajar SMA/SMK/MA</span>
+
+
+
+                  <span class="stat-label-government">Total</span>
+
+
+
+                </div>
+
+
+
+              </div>
+
+
+
+              <div class="stat-item-government">
+
+
+
+                <div class="stat-info-government">
+
+
+
+                  <span class="stat-number-government">Perguruan Tinggi/Lembaga/Pelaku Usaha</span>
+
+
+
+                  <span class="stat-label-government">Total</span>
+
+
+
+                </div>
+
+
+
+              </div>
+
+
+
+              <div class="stat-item-government">
+
+
+
+                <div class="stat-info-government">
+
+
+
+                  <span class="stat-number-government">Masyarakat</span>
+
+
+
+                  <span class="stat-label-government">Total</span>
+
+
+
+                </div>
+
+
+
+              </div>
+
+
+
+              <div class="stat-item-government">
+
+
+
+                <div class="stat-info-government">
+
+
+
+                  <span class="stat-number-government">ASN</span>
+
+
+
+                  <span class="stat-label-government">Total</span>
+
+
+
+                </div>
+
+
+
+              </div>
+
+
+
+            </div>
+
+
+
+          </div>
+
+
+
+        </div>
+
+
+
+      </div>
+
+
+
+    </section><!-- /Stats Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Services Alt Section -->
+
+
+
+
+
+
+
+    </section><!-- /Services Alt Section -->
+
+
+
+
+
+
+
+
+
+
+
+    <section id="cta-box" class="cta-box-section">
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="300">
+
+
+
+        <div class="cta-box text-center">
+
+
+
+          <h3>Dokumen Persyaratan Lomba</h3>
+
+
+
+          <p>Unduh dan lengkapi dokumen persyaratan berikut untuk berpartisipasi dalam Bogor Innovation Award. Pastikan semua berkas yang diperlukan telah dipenuhi dan diisi dengan benar.</p>
+
+
+
+          <a href="https://drive.google.com/drive/folders/1e-EcFPIT0KZGvvBHEHFS9QDmLXjVGTti" target="_blank" rel="noopener noreferrer" class="btn btn-cta">Dokumen</a>
+
+
+
+        </div>
+
+
+
+      </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Call To Action 2 Section -->
+
+
+
+
+
+
+
+    <section id="call-to-action-2" class="call-to-action-2 section light-background">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row g-5 align-items-center">
+
+
+
+
+
+
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="cta-image-wrapper">
+
+
+
+
+
+
+
+              <img src="assets/img/cta/cta-4.webp" alt="Call to Action" class="img-fluid rounded-4">
+
+
+
+
+
+
+
+              <div class="cta-pattern"></div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="cta-content">
+
+
+
+
+
+
+
+              <h2>Transform Your Vision Into Reality Today</h2>
+
+
+
+
+
+
+
+              <p class="lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="cta-features">
+
+
+
+
+
+
+
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="400">
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  <span>Lorem ipsum dolor sit amet consectetur</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="450">
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  <span>Praesent eget risus vitae massa</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="500">
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  <span>Aenean pretium nisi vel pulvinar</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="cta-action mt-5">
+
+
+
+
+
+
+
+                <a href="#" class="btn btn-primary btn-lg me-3">Get Started</a>
+
+
+
+
+
+
+
+                <a href="#" class="btn btn-outline-primary btn-lg">Learn More</a>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Call To Action 2 Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Portfolio Section -->
+
+
+
+
+
+
+
+    <section id="portfolio" class="portfolio section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Portfolio</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="portfolio-filters-container" data-aos="fade-up" data-aos-delay="200">
+
+
+
+
+
+
+
+            <ul class="portfolio-filters isotope-filters">
+
+
+
+
+
+
+
+              <li data-filter="*" class="filter-active">All Work</li>
+
+
+
+
+
+
+
+              <li data-filter=".filter-web">Web Design</li>
+
+
+
+
+
+
+
+              <li data-filter=".filter-graphics">Graphics</li>
+
+
+
+
+
+
+
+              <li data-filter=".filter-motion">Motion</li>
+
+
+
+
+
+
+
+              <li data-filter=".filter-brand">Branding</li>
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-1.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-1.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-web"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Web Design</span>
+
+
+
+
+
+
+
+                  <h3>Modern Dashboard Interface</h3>
+
+
+
+
+
+
+
+                  <p>Maecenas faucibus mollis interdum sed posuere consectetur est at lobortis.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graphics">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-10.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-10.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-graphics"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Graphics</span>
+
+
+
+
+
+
+
+                  <h3>Creative Brand Identity</h3>
+
+
+
+
+
+
+
+                  <p>Vestibulum id ligula porta felis euismod semper at vulputate.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-motion">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-7.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-7.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-motion"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Motion</span>
+
+
+
+
+
+
+
+                  <h3>Product Animation Reel</h3>
+
+
+
+
+
+
+
+                  <p>Donec ullamcorper nulla non metus auctor fringilla dapibus.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-brand">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-4.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-4.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-brand"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Branding</span>
+
+
+
+
+
+
+
+                  <h3>Luxury Brand Package</h3>
+
+
+
+
+
+
+
+                  <p>Aenean lacinia bibendum nulla sed consectetur elit.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-2.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-web"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Web Design</span>
+
+
+
+
+
+
+
+                  <h3>E-commerce Platform</h3>
+
+
+
+
+
+
+
+                  <p>Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-graphics">
+
+
+
+
+
+
+
+              <div class="portfolio-card">
+
+
+
+
+
+
+
+                <div class="portfolio-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/portfolio/portfolio-11.webp" class="img-fluid" alt="" loading="lazy">
+
+
+
+
+
+
+
+                  <div class="portfolio-overlay">
+
+
+
+
+
+
+
+                    <div class="portfolio-actions">
+
+
+
+
+
+
+
+                      <a href="assets/img/portfolio/portfolio-11.webp" class="glightbox preview-link" data-gallery="portfolio-gallery-graphics"><i class="bi bi-eye"></i></a>
+
+
+
+
+
+
+
+                      <a href="portfolio-details.html" class="details-link"><i class="bi bi-arrow-right"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="portfolio-content">
+
+
+
+
+
+
+
+                  <span class="category">Graphics</span>
+
+
+
+
+
+
+
+                  <h3>Digital Art Collection</h3>
+
+
+
+
+
+
+
+                  <p>Cras mattis consectetur purus sit amet fermentum.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Portfolio Item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          </div><!-- End Portfolio Container -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Portfolio Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Pricing Section -->
+
+
+
+
+
+
+
+    <section id="pricing" class="pricing section light-background">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Pricing</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row g-4 justify-content-center">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <!-- Basic Plan -->
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+            <div class="pricing-card">
+
+
+
+
+
+
+
+              <h3>Basic Plan</h3>
+
+
+
+
+
+
+
+              <div class="price">
+
+
+
+
+
+
+
+                <span class="currency">$</span>
+
+
+
+
+
+
+
+                <span class="amount">9.9</span>
+
+
+
+
+
+
+
+                <span class="period">/ month</span>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <p class="description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <h4>Featured Included:</h4>
+
+
+
+
+
+
+
+              <ul class="features-list">
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Duis aute irure dolor
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Excepteur sint occaecat
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Nemo enim ipsam voluptatem
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+              </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <a href="#" class="btn btn-primary">
+
+
+
+
+
+
+
+                Buy Now
+
+
+
+
+
+
+
+                <i class="bi bi-arrow-right"></i>
+
+
+
+
+
+
+
+              </a>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <!-- Standard Plan -->
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="pricing-card popular">
+
+
+
+
+
+
+
+              <div class="popular-badge">Most Popular</div>
+
+
+
+
+
+
+
+              <h3>Standard Plan</h3>
+
+
+
+
+
+
+
+              <div class="price">
+
+
+
+
+
+
+
+                <span class="currency">$</span>
+
+
+
+
+
+
+
+                <span class="amount">19.9</span>
+
+
+
+
+
+
+
+                <span class="period">/ month</span>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <h4>Featured Included:</h4>
+
+
+
+
+
+
+
+              <ul class="features-list">
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Lorem ipsum dolor sit amet
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Consectetur adipiscing elit
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Sed do eiusmod tempor
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Ut labore et dolore magna
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+              </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <a href="#" class="btn btn-light">
+
+
+
+
+
+
+
+                Buy Now
+
+
+
+
+
+
+
+                <i class="bi bi-arrow-right"></i>
+
+
+
+
+
+
+
+              </a>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <!-- Premium Plan -->
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="pricing-card">
+
+
+
+
+
+
+
+              <h3>Premium Plan</h3>
+
+
+
+
+
+
+
+              <div class="price">
+
+
+
+
+
+
+
+                <span class="currency">$</span>
+
+
+
+
+
+
+
+                <span class="amount">39.9</span>
+
+
+
+
+
+
+
+                <span class="period">/ month</span>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <p class="description">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <h4>Featured Included:</h4>
+
+
+
+
+
+
+
+              <ul class="features-list">
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Temporibus autem quibusdam
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Saepe eveniet ut et voluptates
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Nam libero tempore soluta
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Cumque nihil impedit quo
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+                <li>
+
+
+
+
+
+
+
+                  <i class="bi bi-check-circle-fill"></i>
+
+
+
+
+
+
+
+                  Maxime placeat facere possimus
+
+
+
+
+
+
+
+                </li>
+
+
+
+
+
+
+
+              </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <a href="#" class="btn btn-primary">
+
+
+
+
+
+
+
+                Buy Now
+
+
+
+
+
+
+
+                <i class="bi bi-arrow-right"></i>
+
+
+
+
+
+
+
+              </a>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Pricing Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Faq Section -->
+
+
+
+
+
+
+
+    <section id="faq" class="faq section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row gy-5">
+
+
+
+
+
+
+
+          <div class="col-lg-6" data-aos="zoom-out" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="faq-contact-card">
+
+
+
+
+
+
+
+              <div class="card-icon">
+
+
+
+
+
+
+
+                <i class="bi bi-question-circle"></i>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <div class="card-content">
+
+
+
+
+
+
+
+                <h3>Still Have Questions?</h3>
+
+
+
+
+
+
+
+                <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula. Vestibulum ac diam sit amet quam vehicula elementum.</p>
+
+
+
+
+
+
+
+                <div class="contact-options">
+
+
+
+
+
+
+
+                  <a href="#" class="contact-option">
+
+
+
+
+
+
+
+                    <i class="bi bi-envelope"></i>
+
+
+
+
+
+
+
+                    <span>Email Support</span>
+
+
+
+
+
+
+
+                  </a>
+
+
+
+
+
+
+
+                  <a href="#" class="contact-option">
+
+
+
+
+
+
+
+                    <i class="bi bi-chat-dots"></i>
+
+
+
+
+
+
+
+                    <span>Live Chat</span>
+
+
+
+
+
+
+
+                  </a>
+
+
+
+
+
+
+
+                  <a href="#" class="contact-option">
+
+
+
+
+
+
+
+                    <i class="bi bi-telephone"></i>
+
+
+
+
+
+
+
+                    <span>Call Us</span>
+
+
+
+
+
+
+
+                  </a>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="faq-accordion">
+
+
+
+
+
+
+
+              <div class="faq-item faq-active">
+
+
+
+
+
+
+
+                <div class="faq-header">
+
+
+
+
+
+
+
+                  <h3>Vivamus suscipit tortor eget felis porttitor volutpat?</h3>
+
+
+
+
+
+
+
+                  <i class="bi bi-chevron-down faq-toggle"></i>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="faq-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    Nulla quis lorem ut libero malesuada feugiat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Curabitur aliquet quam id dui posuere blandit. Nulla porttitor accumsan tincidunt.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div><!-- End FAQ Item-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="faq-item" data-aos="zoom-in" data-aos-delay="200">
+
+
+
+
+
+
+
+                <div class="faq-header">
+
+
+
+
+
+
+
+                  <h3>Curabitur aliquet quam id dui posuere blandit?</h3>
+
+
+
+
+
+
+
+                  <i class="bi bi-chevron-down faq-toggle"></i>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="faq-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula. Proin eget tortor risus. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div><!-- End FAQ Item-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="faq-item">
+
+
+
+
+
+
+
+                <div class="faq-header">
+
+
+
+
+
+
+
+                  <h3>Sed porttitor lectus nibh ullamcorper sit amet?</h3>
+
+
+
+
+
+
+
+                  <i class="bi bi-chevron-down faq-toggle"></i>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="faq-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada. Vestibulum ac diam sit amet quam vehicula elementum.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div><!-- End FAQ Item-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <div class="faq-item">
+
+
+
+
+
+
+
+                <div class="faq-header">
+
+
+
+
+
+
+
+                  <h3>Nulla quis lorem ut libero malesuada feugiat?</h3>
+
+
+
+
+
+
+
+                  <i class="bi bi-chevron-down faq-toggle"></i>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="faq-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    Donec sollicitudin molestie malesuada. Quisque velit nisi, pretium ut lacinia in, elementum id enim. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div><!-- End FAQ Item-->
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Faq Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Team Section -->
+
+
+
+
+
+
+
+    <section id="team" class="team section light-background">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Team</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="team-slider swiper init-swiper">
+
+
+
+
+
+
+
+          <script type="application/json" class="swiper-config">
+
+
+
+
+
+
+
+            {
+
+
+
+
+
+
+
+              "loop": true,
+
+
+
+
+
+
+
+              "speed": 700,
+
+
+
+
+
+
+
+              "autoplay": {
+
+
+
+
+
+
+
+                "delay": 3000
+
+
+
+
+
+
+
+              },
+
+
+
+
+
+
+
+              "slidesPerView": 1,
+
+
+
+
+
+
+
+              "spaceBetween": 30,
+
+
+
+
+
+
+
+              "breakpoints": {
+
+
+
+
+
+
+
+                "768": {
+
+
+
+
+
+
+
+                  "slidesPerView": 2
+
+
+
+
+
+
+
+                },
+
+
+
+
+
+
+
+                "992": {
+
+
+
+
+
+
+
+                  "slidesPerView": 4
+
+
+
+
+
+
+
+                }
+
+
+
+
+
+
+
+              }
+
+
+
+
+
+
+
+            }
+
+
+
+
+
+
+
+          </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="swiper-wrapper">
+
+
+
+
+
+
+
+            <div class="swiper-slide" data-aos="zoom-in" data-aos-delay="100">
+
+
+
+
+
+
+
+              <div class="team-card">
+
+
+
+
+
+
+
+                <div class="team-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/person/person-m-1.webp" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  <div class="team-overlay">
+
+
+
+
+
+
+
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quam velit, vulputate eu pharetra nec, mattis ac neque.</p>
+
+
+
+
+
+
+
+                    <div class="team-social">
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="team-content">
+
+
+
+
+
+
+
+                  <h4>Daniel Mitchell</h4>
+
+
+
+
+
+
+
+                  <span class="position">Creative Director</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Team Member -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide" data-aos="zoom-in" data-aos-delay="200">
+
+
+
+
+
+
+
+              <div class="team-card">
+
+
+
+
+
+
+
+                <div class="team-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/person/person-f-6.webp" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  <div class="team-overlay">
+
+
+
+
+
+
+
+                    <p>Aliquam tincidunt mauris eu risus. Vestibulum auctor dapibus neque. Nunc dignissim risus id metus.</p>
+
+
+
+
+
+
+
+                    <div class="team-social">
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="team-content">
+
+
+
+
+
+
+
+                  <h4>Rebecca Taylor</h4>
+
+
+
+
+
+
+
+                  <span class="position">Lead Developer</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Team Member -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide" data-aos="zoom-in" data-aos-delay="300">
+
+
+
+
+
+
+
+              <div class="team-card">
+
+
+
+
+
+
+
+                <div class="team-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/person/person-m-6.webp" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  <div class="team-overlay">
+
+
+
+
+
+
+
+                    <p>Cras ornare tristique elit. Integer in dui quis est placerat ornare. Phasellus a lacus a risus.</p>
+
+
+
+
+
+
+
+                    <div class="team-social">
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="team-content">
+
+
+
+
+
+
+
+                  <h4>Marcus Johnson</h4>
+
+
+
+
+
+
+
+                  <span class="position">UI/UX Designer</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Team Member -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide" data-aos="zoom-in" data-aos-delay="400">
+
+
+
+
+
+
+
+              <div class="team-card">
+
+
+
+
+
+
+
+                <div class="team-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/person/person-f-3.webp" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  <div class="team-overlay">
+
+
+
+
+
+
+
+                    <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+
+
+
+
+
+
+
+                    <div class="team-social">
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="team-content">
+
+
+
+
+
+
+
+                  <h4>Jessica Parker</h4>
+
+
+
+
+
+
+
+                  <span class="position">Marketing Strategist</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Team Member -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide" data-aos="zoom-in" data-aos-delay="500">
+
+
+
+
+
+
+
+              <div class="team-card">
+
+
+
+
+
+
+
+                <div class="team-image">
+
+
+
+
+
+
+
+                  <img src="assets/img/person/person-m-2.webp" class="img-fluid" alt="">
+
+
+
+
+
+
+
+                  <div class="team-overlay">
+
+
+
+
+
+
+
+                    <p>Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Vestibulum id ligula porta felis euismod semper.</p>
+
+
+
+
+
+
+
+                    <div class="team-social">
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+                      <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="team-content">
+
+
+
+
+
+
+
+                  <h4>Anthony Rivera</h4>
+
+
+
+
+
+
+
+                  <span class="position">Project Manager</span>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End Team Member -->
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Team Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Testimonials Section -->
+
+
+
+
+
+
+
+    <section id="testimonials" class="testimonials section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Testimonials</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="testimonials-slider swiper init-swiper">
+
+
+
+
+
+
+
+          <script type="application/json" class="swiper-config">
+
+
+
+
+
+
+
+            {
+
+
+
+
+
+
+
+              "loop": true,
+
+
+
+
+
+
+
+              "speed": 800,
+
+
+
+
+
+
+
+              "autoplay": {
+
+
+
+
+
+
+
+                "delay": 5000
+
+
+
+
+
+
+
+              },
+
+
+
+
+
+
+
+              "slidesPerView": 1,
+
+
+
+
+
+
+
+              "spaceBetween": 30,
+
+
+
+
+
+
+
+              "pagination": {
+
+
+
+
+
+
+
+                "el": ".swiper-pagination",
+
+
+
+
+
+
+
+                "type": "bullets",
+
+
+
+
+
+
+
+                "clickable": true
+
+
+
+
+
+
+
+              },
+
+
+
+
+
+
+
+              "breakpoints": {
+
+
+
+
+
+
+
+                "768": {
+
+
+
+
+
+
+
+                  "slidesPerView": 2
+
+
+
+
+
+
+
+                },
+
+
+
+
+
+
+
+                "1200": {
+
+
+
+
+
+
+
+                  "slidesPerView": 3
+
+
+
+
+
+
+
+                }
+
+
+
+
+
+
+
+              }
+
+
+
+
+
+
+
+            }
+
+
+
+
+
+
+
+          </script>
+
+
+
+
+
+
+
+          <div class="swiper-wrapper">
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-m-8.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>Robert Johnson</h3>
+
+
+
+
+
+
+
+                      <h4>Marketing Director</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et maecenas aliquam.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-f-3.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>Lisa Williams</h3>
+
+
+
+
+
+
+
+                      <h4>Product Manager</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-f-10.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>Emma Parker</h3>
+
+
+
+
+
+
+
+                      <h4>UX Designer</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-m-5.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>David Miller</h3>
+
+
+
+
+
+
+
+                      <h4>Senior Developer</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-m-2.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>Michael Davis</h3>
+
+
+
+
+
+
+
+                      <h4>CEO &amp; Founder</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="swiper-slide">
+
+
+
+
+
+
+
+              <div class="testimonial-card">
+
+
+
+
+
+
+
+                <div class="testimonial-content">
+
+
+
+
+
+
+
+                  <p>
+
+
+
+
+
+
+
+                    <i class="bi bi-quote quote-icon"></i>
+
+
+
+
+
+
+
+                    Eius ipsam praesentium dolor quaerat inventore rerum odio. Quos laudantium adipisci eius. Accusamus qui iste cupiditate sed temporibus est aspernatur.
+
+
+
+
+
+
+
+                  </p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="testimonial-profile">
+
+
+
+
+
+
+
+                  <div class="rating">
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                    <i class="bi bi-star-fill"></i>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="profile-info">
+
+
+
+
+
+
+
+                    <img src="assets/img/person/person-f-7.webp" alt="Profile Image">
+
+
+
+
+
+
+
+                    <div>
+
+
+
+
+
+
+
+                      <h3>Sarah Thompson</h3>
+
+
+
+
+
+
+
+                      <h4>Art Director</h4>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+            </div><!-- End testimonial item -->
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+          <div class="swiper-pagination"></div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section><!-- /Testimonials Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Contact Section -->
+
+
+
+
+
+
+
+    <section id="contact" class="contact section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <!-- Section Title -->
+
+
+
+
+
+
+
+      <div class="container section-title" data-aos="fade-up">
+
+
+
+
+
+
+
+        <h2>Contact</h2>
+
+
+
+
+
+
+
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+
+
+
+
+
+
+
+      </div><!-- End Section Title -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row gy-4 mb-5">
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+
+
+
+
+
+
+
+            <div class="info-card">
+
+
+
+
+
+
+
+              <div class="icon-box">
+
+
+
+
+
+
+
+                <i class="bi bi-geo-alt"></i>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <h3>Our Address</h3>
+
+
+
+
+
+
+
+              <p>2847 Rainbow Road, Springfield, IL 62701, USA</p>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+
+
+
+
+
+
+
+            <div class="info-card">
+
+
+
+
+
+
+
+              <div class="icon-box">
+
+
+
+
+
+
+
+                <i class="bi bi-telephone"></i>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <h3>Contact Number</h3>
+
+
+
+
+
+
+
+              <p>Mobile: +1 (555) 123-4567<br>
+
+
+
+
+
+
+
+                Email: info@example.com</p>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+
+
+
+
+
+
+
+            <div class="info-card">
+
+
+
+
+
+
+
+              <div class="icon-box">
+
+
+
+
+
+
+
+                <i class="bi bi-clock"></i>
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+              <h3>Opening Hour</h3>
+
+
+
+
+
+
+
+              <p>Monday - Saturday: 9:00 - 18:00<br>
+
+
+
+
+
+
+
+                Sunday: Closed</p>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="row">
+
+
+
+
+
+
+
+          <div class="col-lg-12">
+
+
+
+
+
+
+
+            <div class="form-wrapper" data-aos="fade-up" data-aos-delay="400">
+
+
+
+
+
+
+
+              <form action="forms/contact.php" method="post" role="form" class="php-email-form">
+
+
+
+
+
+
+
+                <div class="row">
+
+
+
+
+
+
+
+                  <div class="col-md-6 form-group">
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+
+
+
+
+
+                      <span class="input-group-text"><i class="bi bi-person"></i></span>
+
+
+
+
+
+
+
+                      <input type="text" name="name" class="form-control" placeholder="Your name*" required="">
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="col-md-6 form-group">
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+
+
+
+
+
+                      <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+
+
+
+
+
+
+
+                      <input type="email" class="form-control" name="email" placeholder="Email address*" required="">
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="row mt-3">
+
+
+
+
+
+
+
+                  <div class="col-md-6 form-group">
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+
+
+
+
+
+                      <span class="input-group-text"><i class="bi bi-phone"></i></span>
+
+
+
+
+
+
+
+                      <input type="text" class="form-control" name="phone" placeholder="Phone number*" required="">
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="col-md-6 form-group">
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+
+
+
+
+
+                      <span class="input-group-text"><i class="bi bi-list"></i></span>
+
+
+
+
+
+
+
+                      <select name="subject" class="form-control" required="">
+
+
+
+
+
+
+
+                        <option value="">Select service*</option>
+
+
+
+
+
+
+
+                        <option value="Service 1">Consulting</option>
+
+
+
+
+
+
+
+                        <option value="Service 2">Development</option>
+
+
+
+
+
+
+
+                        <option value="Service 3">Marketing</option>
+
+
+
+
+
+
+
+                        <option value="Service 4">Support</option>
+
+
+
+
+
+
+
+                      </select>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="form-group mt-3">
+
+
+
+
+
+
+
+                    <div class="input-group">
+
+
+
+
+
+
+
+                      <span class="input-group-text"><i class="bi bi-chat-dots"></i></span>
+
+
+
+
+
+
+
+                      <textarea class="form-control" name="message" rows="6" placeholder="Write a message*" required=""></textarea>
+
+
+
+
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="my-3">
+
+
+
+
+
+
+
+                    <div class="loading">Loading</div>
+
+
+
+
+
+
+
+                    <div class="error-message"></div>
+
+
+
+
+
+
+
+                    <div class="sent-message">Your message has been sent. Thank you!</div>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+                  <div class="text-center">
+
+
+
+
+
+
+
+                    <button type="submit">Submit Message</button>
+
+
+
+
+
+
+
+                  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+              </form>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </section><!-- /Contact Section -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer id="footer" class="footer light-background">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container footer-top">
+
+
+
+
+
+
+
+      <div class="row gy-4">
+
+
+
+
+
+
+
+        <div class="col-lg-4 col-md-6 footer-about">
+
+
+
+
+
+
+
+          <a href="index.html" class="logo d-flex align-items-center">
+
+
+
+
+
+
+
+            <span class="sitename">MyWebsite</span>
+
+
+
+
+
+
+
+          </a>
+
+
+
+
+
+
+
+          <div class="footer-contact pt-3">
+
+
+
+
+
+
+
+            <p>A108 Adam Street</p>
+
+
+
+
+
+
+
+            <p>New York, NY 535022</p>
+
+
+
+
+
+
+
+            <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+
+
+
+
+
+
+
+            <p><strong>Email:</strong> <span>info@example.com</span></p>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+          <div class="social-links d-flex mt-4">
+
+
+
+
+
+
+
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+
+
+
+
+
+
+
+            <a href=""><i class="bi bi-facebook"></i></a>
+
+
+
+
+
+
+
+            <a href=""><i class="bi bi-instagram"></i></a>
+
+
+
+
+
+
+
+            <a href=""><i class="bi bi-linkedin"></i></a>
+
+
+
+
+
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="col-lg-2 col-md-3 footer-links">
+
+
+
+
+
+
+
+          <h4>Useful Links</h4>
+
+
+
+
+
+
+
+          <ul>
+
+
+
+
+
+
+
+            <li><a href="#">Home</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">About us</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Services</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Terms of service</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Privacy policy</a></li>
+
+
+
+
+
+
+
+          </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="col-lg-2 col-md-3 footer-links">
+
+
+
+
+
+
+
+          <h4>Our Services</h4>
+
+
+
+
+
+
+
+          <ul>
+
+
+
+
+
+
+
+            <li><a href="#">Web Design</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Web Development</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Product Management</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Marketing</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Graphic Design</a></li>
+
+
+
+
+
+
+
+          </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="col-lg-2 col-md-3 footer-links">
+
+
+
+
+
+
+
+          <h4>Hic solutasetp</h4>
+
+
+
+
+
+
+
+          <ul>
+
+
+
+
+
+
+
+            <li><a href="#">Molestiae accusamus iure</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Excepturi dignissimos</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Suscipit distinctio</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Dilecta</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Sit quas consectetur</a></li>
+
+
+
+
+
+
+
+          </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="col-lg-2 col-md-3 footer-links">
+
+
+
+
+
+
+
+          <h4>Nobis illum</h4>
+
+
+
+
+
+
+
+          <ul>
+
+
+
+
+
+
+
+            <li><a href="#">Ipsam</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Laudantium dolorum</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Dinera</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Trodelas</a></li>
+
+
+
+
+
+
+
+            <li><a href="#">Flexo</a></li>
+
+
+
+
+
+
+
+          </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container copyright text-center mt-4">
+
+
+
+
+
+
+
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">MyWebsite</strong> <span>All Rights Reserved</span></p>
+
+
+
+
+
+
+
+      <div class="credits">
+
+
+
+
+
+
+
+        <!-- All the links in the footer should remain intact. -->
+
+
+
+
+
+
+
+        <!-- You can delete the links only if you've purchased the pro version. -->
+
+
+
+
+
+
+
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+
+
+
+
+
+
+
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+
+
+
+
+
+
+
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Scroll Top -->
+
+
+
+
+
+
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Preloader -->
+
+
+
+
+
+
+
+  <div id="preloader"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Vendor JS Files -->
+
+
+
+
+
+
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/aos/aos.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+
+
+
+
+
+
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Main JS File -->
+
+
+
+
+
+
+
+  <script src="assets/js/main.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
